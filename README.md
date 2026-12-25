@@ -34,6 +34,7 @@ N is the **b-coefficient of NIST P-256 / secp256r1, verbatim** — a curve param
 | `writeup/PUBLISHED.md` | the published adjudication (sections 1–9) |
 | `writeup/report.md` | the full ledger, programs A–F |
 | `writeup/x_thread.md` | the 25-post X thread (v4) |
+| `writeup/github_companion.md` | standalone GitHub companion post + short teaser |
 | `log/log.md` | session log §1–59 — every claim cites its section |
 | `artifacts/scripts/` | 82 Python scripts, s1–s71 (sympy + stdlib only; no sage/pari) |
 | `artifacts/outputs/` | 90 captured run outputs |
